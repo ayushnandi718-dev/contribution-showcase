@@ -1,20 +1,20 @@
 # Contribution credit audit
 
-Manually maintained by [@ayushnandi718-dev](https://github.com/ayushnandi718-dev). Last updated 2026-11-26.
+Manually maintained by [@ayushnandi718-dev](https://github.com/ayushnandi718-dev). Last updated 2026-12-24.
 
-Covers all 35 authored PRs, 3 reviews, 5 issues, and 2 Q&A answers that were accepted when Galaxy Brain was earned in repositories owned by other users — my own projects are intentionally excluded. The full "what I did" write-up is in [README.md](README.md).
+Covers all 37 authored PRs, 3 reviews, 5 issues, and 2 Q&A answers that were accepted when Galaxy Brain was earned in repositories owned by other users — my own projects are intentionally excluded. The full "what I did" write-up is in [README.md](README.md).
 
 ## Summary
 
 | Status | Items | Repositories |
 | --- | ---: | ---: |
 | Merged | 15 | 8 |
-| Open / in review | 13 | 12 |
+| Open / in review | 15 | 14 |
 | Closed without merge | 7 | 5 |
 | Reviews on others' PRs | 3 | 1 |
 | Issues opened in others' repos | 5 | 3 |
 | Answers accepted at badge time | 2 | 2 |
-| **Total** | **45** | **26** |
+| **Total** | **47** | **28** |
 
 The 5 issues authored in other people's repos are: medusa [#17977](https://github.com/medusajs/medusa/issues/17977) (closed after bot PR [#17978](https://github.com/medusajs/medusa/pull/17978) merged), facebook/react [#36996](https://github.com/facebook/react/issues/36996) and [#36997](https://github.com/facebook/react/issues/36997) (closed as stale/unconfirmed), and tldr [#23101](https://github.com/tldr-pages/tldr/issues/23101) and [#23102](https://github.com/tldr-pages/tldr/issues/23102) (closed page requests). No follow-up is possible on the closed ones; medusa is documented below.
 
@@ -51,6 +51,8 @@ The remaining open PRs in [README.md](README.md) are awaiting maintainer review.
 New on 2026-11-24: [talk-transcripts #122](https://github.com/matthiasn/talk-transcripts/pull/122) was opened after claiming issue [#98](https://github.com/matthiasn/talk-transcripts/issues/98). It adds the *Thinking In Data* transcript generated from the linked talk's English auto-generated YouTube captions, because the InfoQ page has no public transcript text; the limitation is disclosed in the PR body. It is open and awaiting maintainer review, with no separate ping needed beyond the claim comment.
 
 Also new on 2026-11-24: [unslop-anything #110](https://github.com/erkamyaman/unslop-anything/pull/110) was opened after claiming issue [#107](https://github.com/erkamyaman/unslop-anything/issues/107) and was **merged on 2026-11-24T16:44:19Z** as squash commit `972ead5`. It extends the `sparkle-icon` rule to match quoted SF Symbols such as `sparkles.rectangle.stack` and `wand.and.sparkles`. CodeRabbit found several regressions across review rounds — derived `wand.and.stars` names, mixed-quote literals, JSX prose apostrophes, nested Swift interpolation, and Swift raw strings — fixed in `9c2b019`, `1a6ad4d`, `c0cb994`, and `f9e882f`. Locally, `npm test` passes 74/74 and the research pipeline passes 21/21; GitGuardian passes. The five failed `Test` runs on the fork branch did **not** run any job: GitHub reported "This workflow run required approval but was not approved before it expired." The squash-merge run on `main` passed the identical workflow in 16s, and both the detector and test changes are present on `main`. The [contributors graph](https://github.com/erkamyaman/unslop-anything/graphs/contributors?from=2026-08-21T18%3A30%3A00.000Z) now lists `ayushnandi718-dev` with 1 contribution from that squash commit.
+
+New on 2026-12-24: two open PRs in new external repositories. [Kuldeeep18/gitcompare #65](https://github.com/Kuldeeep18/gitcompare/pull/65) resolves issue [#46](https://github.com/Kuldeeep18/gitcompare/issues/46) by adding a keyboard-accessible skip link as the first focusable element of `RootLayout` and moving the single `<main id="main-content">` landmark into `src/app/layout.tsx` (removing the nested `<main>` from `src/app/page.tsx`). [biopython/biopython #5491](https://github.com/biopython/biopython/pull/5491) resolves issue [#5481](https://github.com/biopython/biopython/issues/5481) by raising a clear `ValueError("no bases available to calculate melting temperature")` from `Tm_NN` and `Tm_GC` after sequence validation instead of internal `IndexError`/`ZeroDivisionError`; it adds `Tests/test_MeltingTemp.py` (5 tests pass) and keeps all 48 `MeltingTemp.py` doctests green, with `Tm_Wallace("")` unchanged. Both are awaiting maintainer review; no credit or review requests sent yet.
 
 ## Q&A answers accepted at badge time
 

@@ -2,7 +2,7 @@
 
 Hi, I'm **Ayush Nandi** ([@ayushnandi718-dev](https://github.com/ayushnandi718-dev)), also known as **rva.creates**. This repository is a shout-out board for every contribution I've made to **other people's** public repositories — authored pull requests (merged, in review, or closed), code reviews on other people's PRs, issues I reported, and accepted answers in other people's GitHub Discussions. My own projects are intentionally not listed here.
 
-**Snapshot:** 2026-11-26 · **35 authored pull requests + 3 reviews + 5 issues + 2 answers accepted at badge time (1 currently marked)** · **26 external repositories** · 15 merged · 13 open · 7 closed without merge
+**Snapshot:** 2026-12-24 · **37 authored pull requests + 3 reviews + 5 issues + 2 answers accepted at badge time (1 currently marked)** · **28 external repositories** · 15 merged · 15 open · 7 closed without merge
 
 [GitHub achievements](https://github.com/ayushnandi718-dev?tab=achievements): Pull Shark ×2, Pair Extraordinaire, YOLO, Quickdraw, and **Galaxy Brain** — earned when two Q&A answers were accepted on 2026-11-24/25. One is still marked accepted; the Quartz answer was later unmarked but the badge remains.
 
@@ -53,14 +53,16 @@ For OrbitDine I shipped the full Next.js frontend (marketing, dashboard, auth, a
 | [refined-github/refined-github](https://github.com/refined-github/refined-github) | [#9788](https://github.com/refined-github/refined-github/pull/9788) | Replaced outdated `.Layout-sidebar` class selectors. | 2026-07-10 |
 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | [#110](https://github.com/erkamyaman/unslop-anything/pull/110) | Extended SwiftUI `sparkle-icon` detection to match quoted SF Symbols such as `sparkles.rectangle.stack` and `wand.and.sparkles`, with regression tests. | 2026-11-24 |
 
-## Open contributions — in review (13)
+## Open contributions — in review (15)
 
 | Repository | PR | What I did | Status |
 | --- | --- | --- | --- |
 | [arunbhardwaj/LeetHub-2.0](https://github.com/arunbhardwaj/LeetHub-2.0) | [#255](https://github.com/arunbhardwaj/LeetHub-2.0/pull/255) | Multi-platform support, difficulty folders, custom commits and auto README. | Open — no maintainer feedback yet. |
+| [biopython/biopython](https://github.com/biopython/biopython) | [#5491](https://github.com/biopython/biopython/pull/5491) | Replaced internal `IndexError` / `ZeroDivisionError` on empty or all-invalid sequences in `Tm_NN` and `Tm_GC` with a clear `ValueError`; added `Tests/test_MeltingTemp.py` (fixes #5481). | Open — awaiting review; 5 new tests and 48 doctests pass locally. |
 | [bobeff/programming-math-science](https://github.com/bobeff/programming-math-science) | [#21](https://github.com/bobeff/programming-math-science/pull/21) | Added "Git from the Inside Out" to Version control tools. | Open — no maintainer feedback yet. |
 | [e2b-dev/fragments](https://github.com/e2b-dev/fragments) | [#233](https://github.com/e2b-dev/fragments/pull/233) | Fix race condition in sandbox multi-file writes. | Open — awaiting review. |
 | [GDGAhmedabad/Awesome-Learning-Resources](https://github.com/GDGAhmedabad/Awesome-Learning-Resources) | [#407](https://github.com/GDGAhmedabad/Awesome-Learning-Resources/pull/407) | Added "The Rust Programming Language" official book. | Open — no maintainer feedback yet. |
+| [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare) | [#65](https://github.com/Kuldeeep18/gitcompare/pull/65) | Added a keyboard-accessible skip link and a single `<main id="main-content">` landmark shared by every route (fixes #46). | Open — awaiting review. |
 | [lauragift21/awesome-learning-resources](https://github.com/lauragift21/awesome-learning-resources) | [#244](https://github.com/lauragift21/awesome-learning-resources/pull/244) | Added official Go documentation to Golang resources. | Open — no maintainer feedback yet. |
 | [matthiasn/talk-transcripts](https://github.com/matthiasn/talk-transcripts) | [#122](https://github.com/matthiasn/talk-transcripts/pull/122) | Added a transcript of Stuart Sierra's *Thinking In Data* and linked it from the speaker index, closing issue #98. | Open — awaiting review; transcript generated from the talk's auto-generated captions because InfoQ has no public transcript text. |
 | [nteract/papermill](https://github.com/nteract/papermill) | [#895](https://github.com/nteract/papermill/pull/895) | Added citation instructions for academic papers. | Open — awaiting review. |
