@@ -2,7 +2,7 @@
 
 Hi, I'm **Ayush Nandi** ([@ayushnandi718-dev](https://github.com/ayushnandi718-dev)), also known as **rva.creates**. This repository is a shout-out board for every contribution I've made to **other people's** public repositories — authored pull requests (merged, in review, or closed), code reviews on other people's PRs, issues I reported, and accepted answers in other people's GitHub Discussions. My own projects are intentionally not listed here.
 
-**Snapshot:** 2026-12-26 · **37 authored pull requests + 3 reviews + 5 issues + 2 answers accepted at badge time (1 currently marked)** · **28 external repositories** · 16 merged · 13 open · 8 closed without merge
+**Snapshot:** 2026-12-26 · **38 authored pull requests + 6 reviews + 5 issues + 2 answers accepted at badge time (1 currently marked)** · **28 external repositories** · 16 merged · 14 open · 8 closed without merge
 
 [GitHub achievements](https://github.com/ayushnandi718-dev?tab=achievements): Pull Shark ×2, Pair Extraordinaire, YOLO, Quickdraw, and **Galaxy Brain** — earned when two Q&A answers were accepted on 2026-11-24/25. One is still marked accepted; the Quartz answer was later unmarked but the badge remains.
 
@@ -54,10 +54,11 @@ For OrbitDine I shipped the full Next.js frontend (marketing, dashboard, auth, a
 | [refined-github/refined-github](https://github.com/refined-github/refined-github) | [#9788](https://github.com/refined-github/refined-github/pull/9788) | Replaced outdated `.Layout-sidebar` class selectors. | 2026-07-10 |
 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | [#110](https://github.com/erkamyaman/unslop-anything/pull/110) | Extended SwiftUI `sparkle-icon` detection to match quoted SF Symbols such as `sparkles.rectangle.stack` and `wand.and.sparkles`, with regression tests. | 2026-11-24 |
 
-## Open contributions — in review (13)
+## Open contributions — in review (14)
 
 | Repository | PR | What I did | Status |
 | --- | --- | --- | --- |
+| [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare) | [#99](https://github.com/Kuldeeep18/gitcompare/pull/99) | Added a shared `parseDate()` guard across `formatDate`, `getAccountAge`, `formatAccountAge`, `getDaysBetween`, and `getRelativeTime`, with Vitest coverage for invalid/NaN dates (fixes #15). | Open — Node 20/22 CI green; awaiting `wocs` + `level 1` labels and review. |
 | [arunbhardwaj/LeetHub-2.0](https://github.com/arunbhardwaj/LeetHub-2.0) | [#255](https://github.com/arunbhardwaj/LeetHub-2.0/pull/255) | Multi-platform support, difficulty folders, custom commits and auto README. | Open — no maintainer feedback yet. |
 | [bobeff/programming-math-science](https://github.com/bobeff/programming-math-science) | [#21](https://github.com/bobeff/programming-math-science/pull/21) | Added "Git from the Inside Out" to Version control tools. | Open — no maintainer feedback yet. |
 | [e2b-dev/fragments](https://github.com/e2b-dev/fragments) | [#233](https://github.com/e2b-dev/fragments/pull/233) | Fix race condition in sandbox multi-file writes. | Open — awaiting review. |
@@ -85,12 +86,15 @@ One-time review requests were posted on 2026-11-24 on the eight open PRs that ha
 | [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | [#24087](https://github.com/PrefectHQ/prefect/pull/24087) | RFC-correct `Retry-After` handling in concurrency slot acquisition. | Closed by `desertaxle` on 2026-11-25 as superseded by bot PR [#24086](https://github.com/PrefectHQ/prefect/pull/24086), which merged the same day; all 163 checks had been green at head `61e12dd`. |
 | [tldr-pages/tldr](https://github.com/tldr-pages/tldr) | [#23099](https://github.com/tldr-pages/tldr/pull/23099), [#23100](https://github.com/tldr-pages/tldr/pull/23100) | Added `net` pages. | CLA not signed. |
 
-## Reviews on other people's PRs (3)
+## Reviews on other people's PRs (6)
 
 These are not my PRs — I reviewed them. Listed for completeness because the work was done in someone else's repository.
 
 | Repository | PR | My review | Date |
 | --- | --- | --- | --- |
+| [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare) | [#70](https://github.com/Kuldeeep18/gitcompare/pull/70) (by jay23606) | 💬 Commented — endorsed the `Bytes` → `Repos` fix; flagged merge conflicts, stale branch reintroducing #65, 37-file scope beyond #54, CI workflow weakening, and missing `Closes #54` / WOCS labels. | 2026-12-26 |
+| [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare) | [#72](https://github.com/Kuldeeep18/gitcompare/pull/72) (by Aryanxp1) | 💬 Commented — clean `SCORE_WEIGHTS` / Jupyter Notebook color fix; pointed out the failed WOCS pre-merge label check. | 2026-12-26 |
+| [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare) | [#97](https://github.com/Kuldeeep18/gitcompare/pull/97) (by Nandaninaulaa) | 💬 Commented — reviewed WIP API cache-header work; noted missing `/api/github/repos` test coverage, unfinished hook tests vs `Closes #83`, and WOCS labels. | 2026-12-26 |
 | [nteract/papermill](https://github.com/nteract/papermill) | [#865](https://github.com/nteract/papermill/pull/865) (by Br1an67) | ✅ Approved — nbformat minimum bump for NumPy 2.0. | 2026-07-08 |
 | [nteract/papermill](https://github.com/nteract/papermill) | [#890](https://github.com/nteract/papermill/pull/890) (by dhruvatr) | ✅ Approved — grammar fix in stale-PR notification. | 2026-07-08 |
 | [nteract/papermill](https://github.com/nteract/papermill) | [#892](https://github.com/nteract/papermill/pull/892) (by paranoa233) | 💬 Commented — copying parameter cell metadata. | 2026-07-08 |
