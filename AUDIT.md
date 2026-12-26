@@ -1,6 +1,6 @@
 # Contribution credit audit
 
-Manually maintained by [@ayushnandi718-dev](https://github.com/ayushnandi718-dev). Last updated 2026-12-24.
+Manually maintained by [@ayushnandi718-dev](https://github.com/ayushnandi718-dev). Last updated 2026-12-26.
 
 Covers all 37 authored PRs, 3 reviews, 5 issues, and 2 Q&A answers that were accepted when Galaxy Brain was earned in repositories owned by other users — my own projects are intentionally excluded. The full "what I did" write-up is in [README.md](README.md).
 
@@ -8,9 +8,9 @@ Covers all 37 authored PRs, 3 reviews, 5 issues, and 2 Q&A answers that were acc
 
 | Status | Items | Repositories |
 | --- | ---: | ---: |
-| Merged | 15 | 8 |
-| Open / in review | 15 | 14 |
-| Closed without merge | 7 | 5 |
+| Merged | 16 | 9 |
+| Open / in review | 13 | 12 |
+| Closed without merge | 8 | 6 |
 | Reviews on others' PRs | 3 | 1 |
 | Issues opened in others' repos | 5 | 3 |
 | Answers accepted at badge time | 2 | 2 |
@@ -34,6 +34,7 @@ A "✅" means the repository's contributor/credit files contain my handle or nam
 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | #110 | ✅ Graph credit | The [contributors graph](https://github.com/erkamyaman/unslop-anything/graphs/contributors?from=2026-08-21T18%3A30%3A00.000Z) lists `ayushnandi718-dev` with 1 contribution. Squash commit `972ead5` is authored by `rva.creates <ayushnandi718@gmail.com>` on 2026-11-24; the repo has no separate credit file. |
 | [0ex/more-awesome](https://github.com/0ex/more-awesome) | #419 | ⏳ Requested | [Credit request](https://github.com/0ex/more-awesome/pull/419#issuecomment-7124532308) — no maintainer response yet. PR merged 2026-10-24 as `c75c09b`, but that merge commit is authored by maintainer `Devin Bayer <dev@doubly.so>`, and the repo has no credit file, so the contributors graph does not attribute it to me. |
 | [refined-github/refined-github](https://github.com/refined-github/refined-github) | #9788 | ✅ Graph credit | [Contributors graph](https://github.com/refined-github/refined-github/graphs/contributors) lists `ayushnandi718-dev` with 1 contribution. PR merged 2026-07-10 as `c7ef181`, authored by `rva.creates <ayushnandi718@gmail.com>`. No separate credit file exists; the [polling comment](https://github.com/refined-github/refined-github/pull/9788#issuecomment-7124532326) is resolved by the graph record. |
+| [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare) | #65 | ⏳ Requested | Merged 2026-12-24T17:05:06Z; repo has neither a `CONTRIBUTORS.md` nor a credits section in README. [Contributor mention request](https://github.com/Kuldeeep18/gitcompare/pull/65#issuecomment-8095744004) posted 2026-12-26, awaiting reply. |
 
 ## Unresolved contributions needing action
 
@@ -52,7 +53,7 @@ New on 2026-11-24: [talk-transcripts #122](https://github.com/matthiasn/talk-tra
 
 Also new on 2026-11-24: [unslop-anything #110](https://github.com/erkamyaman/unslop-anything/pull/110) was opened after claiming issue [#107](https://github.com/erkamyaman/unslop-anything/issues/107) and was **merged on 2026-11-24T16:44:19Z** as squash commit `972ead5`. It extends the `sparkle-icon` rule to match quoted SF Symbols such as `sparkles.rectangle.stack` and `wand.and.sparkles`. CodeRabbit found several regressions across review rounds — derived `wand.and.stars` names, mixed-quote literals, JSX prose apostrophes, nested Swift interpolation, and Swift raw strings — fixed in `9c2b019`, `1a6ad4d`, `c0cb994`, and `f9e882f`. Locally, `npm test` passes 74/74 and the research pipeline passes 21/21; GitGuardian passes. The five failed `Test` runs on the fork branch did **not** run any job: GitHub reported "This workflow run required approval but was not approved before it expired." The squash-merge run on `main` passed the identical workflow in 16s, and both the detector and test changes are present on `main`. The [contributors graph](https://github.com/erkamyaman/unslop-anything/graphs/contributors?from=2026-08-21T18%3A30%3A00.000Z) now lists `ayushnandi718-dev` with 1 contribution from that squash commit.
 
-New on 2026-12-24: two open PRs in new external repositories. [Kuldeeep18/gitcompare #65](https://github.com/Kuldeeep18/gitcompare/pull/65) resolves issue [#46](https://github.com/Kuldeeep18/gitcompare/issues/46) by adding a keyboard-accessible skip link as the first focusable element of `RootLayout` and moving the single `<main id="main-content">` landmark into `src/app/layout.tsx` (removing the nested `<main>` from `src/app/page.tsx`). [biopython/biopython #5491](https://github.com/biopython/biopython/pull/5491) resolves issue [#5481](https://github.com/biopython/biopython/issues/5481) by raising a clear `ValueError("no bases available to calculate melting temperature")` from `Tm_NN` and `Tm_GC` after sequence validation instead of internal `IndexError`/`ZeroDivisionError`; it adds `Tests/test_MeltingTemp.py` (5 tests pass) and keeps all 48 `MeltingTemp.py` doctests green, with `Tm_Wallace("")` unchanged. Both are awaiting maintainer review; no credit or review requests sent yet.
+New on 2026-12-24: two PRs in new external repositories. [Kuldeeep18/gitcompare #65](https://github.com/Kuldeeep18/gitcompare/pull/65) resolves issue [#46](https://github.com/Kuldeeep18/gitcompare/issues/46) by adding a keyboard-accessible skip link as the first focusable element of `RootLayout` and moving the single `<main id="main-content">` landmark into `src/app/layout.tsx` (removing the nested `<main>` from `src/app/page.tsx`). It was **merged on 2026-12-24T17:05:06Z** after the maintainer's star check and green CI (Node 20/22 lint, typecheck, test, build, plus WOCS Pre-Merge Label Check on attempt #2). The repo has no `CONTRIBUTORS.md` or credits section in the README; a [contributor mention request](https://github.com/Kuldeeep18/gitcompare/pull/65#issuecomment-8095744004) was posted on 2026-12-26 and is awaiting a reply. [biopython/biopython #5491](https://github.com/biopython/biopython/pull/5491) resolves issue [#5481](https://github.com/biopython/biopython/issues/5481) by raising a clear `ValueError("no bases available to calculate melting temperature")` from `Tm_NN` and `Tm_GC` after sequence validation instead of internal `IndexError`/`ZeroDivisionError`; it adds `Tests/test_MeltingTemp.py` (5 tests pass) and keeps all 48 `MeltingTemp.py` doctests green, with `Tm_Wallace("")` unchanged. `peterjc` closed it without merge on 2026-12-24T21:44:44Z because it did not follow the PR template and he prioritized [#5492](https://github.com/biopython/biopython/pull/5492), whose author commented first on #5481; all CI checks (CircleCI, AppVeyor, pre-commit.ci) had passed.
 
 ## Q&A answers accepted at badge time
 
@@ -63,4 +64,4 @@ New on 2026-12-24: two open PRs in new external repositories. [Kuldeeep18/gitcom
 
 Both answers were accepted when [Galaxy Brain](https://github.com/ayushnandi718-dev?tab=achievements) was earned, so the badge remains. On 2026-11-26T07:57:33Z, discussion author `birgerj` asked maintainer `@lahma` whether the smaller MySQL `BLOB` was deliberate and said they would prepare a PR with a reference to this discussion. The acceptance was gone on recheck; I did not reping. The other answers I posted (FinanceOS #3, tailwind-variants #299, Scalar #5463, Prisma #25111, goose #13791, and RF4 simulator #397) remain unaccepted and are not counted.
 
-Credit requests remain unanswered on more-awesome #419 only. refined-github #9788 is now resolved through the contributors graph (fregante's only comment is the original merge-time thanks). OrbitDine and unslop-anything also list the user in their contributor records — resolved. env-saaf confirmed the user is counted and queued for the README list. Prefect #24087 was closed as superseded by bot PR #24086 on 2026-11-25; no further action.
+Credit requests remain unanswered on more-awesome #419 and gitcompare #65 (posted 2026-12-26). refined-github #9788 is now resolved through the contributors graph (fregante's only comment is the original merge-time thanks). OrbitDine and unslop-anything also list the user in their contributor records — resolved. env-saaf confirmed the user is counted and queued for the README list. Prefect #24087 was closed as superseded by bot PR #24086 on 2026-11-25; no further action.
